@@ -1,4 +1,4 @@
-PUfIN is compatible with standard and custom variable keys as well as Nuisance [Interaction Modes](Modes), which are detailed in the following document.
+PUfIN is compatible with standard and custom variable keys, which are detailed in the following document.
  
 > *...under construction...*
  
@@ -315,7 +315,7 @@ $$
 ## Using PUfIN Custom Variables
  
 PUfIN comes with built-in custom variables, which are defined and computed in 
-[ParticlePlots.py](../src/ParticlePlots.py). 
+```ParticlePlots.py```. 
 However, due to the added compute time used to calculate these variables, activation of these variables is required before using them. 
 The custom variables and flags are separated into 4 categories--
 [Evis Variables](#evis-variables), 
