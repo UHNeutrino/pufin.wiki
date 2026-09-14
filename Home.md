@@ -1,5 +1,5 @@
 Welcome to the PUfiN wiki!
-This wiki is for more detailed information on the Plotting Utility for 
+This wiki is for more up-to-date and detailed information on the Plotting Utility for 
 Interacting Neutrinos (PUfIN) made by Lars Bøe and Kristen Dobbs.
 
 # Functionality
@@ -22,3 +22,10 @@ PUfIN consists of 4 independent functions, each of which serves a distinct purpo
  + **GenSubmit**
     > For setup instructions and more detailed information on this function, see
   [GenSubmit](GenSubmit.md)
+
+
+# Internal Resources
+
++ Find descriptions or definitions of built-in and custom variables on the [Variables](Variables.md) page
+
++ Identify Nuissance [interaction modes](InteractionModes.md)
