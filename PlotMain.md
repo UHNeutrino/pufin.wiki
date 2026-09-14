@@ -1,5 +1,3 @@
-# PlotMain.py
-
 PlotMain.py is a plotting function that uses interaction data in flattened root files as well as flux histograms to output organized files and figures with several extensions (.root, .png, and/or .pdf). This function can be used to reweight and plot data in a variety of forms (as outlined [here](#functionality)) and also supports [custom variables](VariablesAndModes.md#using-pufin-custom-variables) not included in standard root trees.
 
 <details>
@@ -17,7 +15,7 @@ PlotMain.py is a plotting function that uses interaction data in flattened root 
 + Identify Nuisance interaction mode codes with [Nuisance HEPForge](https://nuisance.hepforge.org/tutorials/interaction_modes.html)
   or this [internal document](info/VariablesAndModes.md)
 
-+ Identify NEUT, GENIE, and PUfIN variables by referencing [VariablesAndModes.md](info/VariablesAndModes.md)
++ Identify NEUT, GENIE, and PUfIN variables by referencing [Variables.md](Variables.md)
 
 </details>
 
@@ -393,7 +391,7 @@ Example config
 
 + ```"File1":``` file (as a string) that acts as the ratio numerator
 + ```"File2":``` file (as a string) that acts as the ratio denominator
-+ ```"Cut":``` see [making cuts](VariablesAndModes.md#making-cuts-with-variables-flags--modes) for more information
++ ```"Cut":``` see [making cuts](Variables.md#making-cuts-with-variables-flags--modes) for more information
 + ```"Var1":``` x-axis variable
 + ```"Var2":``` y-axis variable
 + ```"AxisInfo":``` entered as a single string with entries separated by commas in the following form
@@ -419,7 +417,7 @@ Example config
   
 <!-- Example 2DRatio entry and link to config file with another example -->
 
-> Note: In ```global```, raw file data was reweighted and area normalized using ```"FluxReweight":```, the color palette was set by adding ```"Palette": "kRainBow"```, and [PUfIN custom variable](VariablesAndModes.md#using-pufin-custom-variables) CosLep was activated by setting ```"TkiB": true```
+> Note: In ```global```, raw file data was reweighted and area normalized using ```"FluxReweight":```, the color palette was set by adding ```"Palette": "kRainBow"```, and [PUfIN custom variable](Variables.md#using-pufin-custom-variables) CosLep was activated by setting ```"TkiB": true```
 ```
     "2DRatio":
         {
