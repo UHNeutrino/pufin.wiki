@@ -19,23 +19,6 @@ PlotMain.py is a plotting function that uses interaction data in flattened root 
 
 </details>
 
-<details>
-<summary><h2> Outline </h2></summary>
-  
-+ [Setup](#setup)
-+ [Functionality](#functionality)
-  + [Reweighting with ```"FluxReweight":```](#reweighting-with-fluxreweight)
-  + [Plotting with ```"plots":```](#plotting-with-plots)
-  + [Plotting with ```"stacks":```](#plotting-with-stacks)
-  + [Plotting with ```"overlap":```](#plotting-with-overlap)
-  + [Plotting with ```"1DSame":```](#plotting-with-1dsame)
-  + [Plotting with ```"Contour":```](#plotting-with-contour)
-  + [Plotting with ```"ContourStyle":```](#plotting-with-contourstyle)
-  + [Plotting with ```"quantiles":```](#plotting-with-quantiles)
-  + [Plotting with ```"2DRatio":```](#plotting-with-2dratio)
-+ [Using PlotMain.py](#using-plotmainpy)
-
-</details>
 
 ## Setup
 After installing PUfIN using:
