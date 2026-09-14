@@ -9,19 +9,19 @@ PUfIN consists of 4 independent functions, each of which serves a distinct purpo
  + **PlotMain** \
    PlotMain.py is a plotting function that uses interaction data in flattened root files as well as flux histograms to output organized files and figures with several extensions (.root, .png, and/or .pdf). This function can be used to reweight and plot data in a variety of forms and also supports [custom variables](Variables.md#using-pufin-custom-variables) not included in standard root trees.
     > For setup instructions and more detailed information on this function, see
-  [PlotMain](PlotMain.md)
+  [PlotMain](PlotMain)
 
  + **GenMain** 
     > For setup instructions and more detailed information on this function, see
-  [GenMain](GenMain.md)
+  [GenMain](GenMain)
 
  + **WeightMain**
     > For setup instructions and more detailed information on this function, see
-  [WeightMain](WeightMain.md)
+  [WeightMain](WeightMain)
 
  + **GenSubmit**
     > For setup instructions and more detailed information on this function, see
-  [GenSubmit](GenSubmit.md)
+  [GenSubmit](GenSubmit)
 
 
 # Internal Resources
